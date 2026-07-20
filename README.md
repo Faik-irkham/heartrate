@@ -87,7 +87,3 @@ Ini adalah bagian "mesin" aplikasi. Kita menggunakan `SensorManager`.
 
 - **Layar Putih?** Pastikan Anda membungkus kode dengan `Box(modifier = Modifier.background(MaterialTheme.colorScheme.background))`.
 - **Izin Tidak Muncul?** Coba klik tombol "Grant Permission" manual di layar aplikasi, atau hapus data aplikasi di pengaturan jam dan buka kembali.
-
----
-
-_Dibuat dengan ❤️ untuk para pengembang Wear OS masa depan._
